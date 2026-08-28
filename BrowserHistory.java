@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class BrowserHistoryStack {
+public class BrowserHistory {
     static final int MAX_SIZE = 100;
     static String[] stack = new String[MAX_SIZE];
     static int top = -1;
